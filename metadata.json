@@ -1,0 +1,5 @@
+{
+  "name": "Adopt Me Value Checker",
+  "description": "An interface to look up trading values for items in the Roblox game 'Adopt Me!', using information from leading value sites.",
+  "requestFramePermissions": []
+}
